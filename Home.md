@@ -1,6 +1,6 @@
 Welcome to the - wiki!
 
-а - 1
+[2 страна](https://github.com/sinisa632/-/wiki/2) - 1
 
 ш - 2
 
