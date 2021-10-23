@@ -1,0 +1,1 @@
+![квадрат](https://www.desmos.com/calculator/bm9drzwti5)
